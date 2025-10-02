@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | Contact form</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/images/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-[hsl(148,38%,91%)] font-[Karla] min-h-screen flex items-center justify-center"
+  >
+    <!-- Card -->
+    <div class="bg-white w-[38rem] max-md:w-80 p-5 rounded-lg shadow-lg">
+      <!-- Success card message -->
+      <div class="flex justify-center hidden" id="success">
+        <div
+          class="bg-[hsl(187,24%,22%)] w-100 max-md:w-80 rounded-lg text-white p-0 px-10 h-auto py-4 absolute top-1"
+        >
+          <div class="flex space-x-2">
+            <img src="./assets/images/icon-success-check.svg" alt="" class="" />
+            <p class="font-semibold">Message Sent</p>
+          </div>
+          <p class="text-gray-300 mt-2">
+            Thanks for completing the form. We'll be in touch soon!
+          </p>
+        </div>
+      </div>
+
+      <p class="text-3xl font-semibold px-6">Contact Us</p>
+
+      <!-- container housing the two input boxes -->
+      <div class="flex justify-evenly mt-2 max-md:block max-md:px-7">
+        <div>
+          <label class="text-gray-400 block">First Name *</label>
+          <input
+            required
+            id="first-name-input"
+            type="text"
+            class="border outline-none px-5 rounded-lg w-full md:w-60 h-10 mt-2 hover:border-[hsl(169,82%,27%)]"
+          />
+          <p id="first-name-error" class="text-red-500 mt-1"></p>
+        </div>
+        <div>
+          <label class="text-gray-400 block">Last Name *</label>
+          <input
+            required
+            id="last-name-input"
+            type="text"
+            class="border outline-none px-5 rounded-lg w-full md:w-60 h-10 mt-2 hover:border-[hsl(169,82%,27%)]"
+          />
+          <p id="last-name-error" class="text-red-500 mt-1"></p>
+        </div>
+      </div>
+
+      <!-- email input -->
+      <div class="mt-4 px-7 text-gray-400">
+        <label>Email Address *</label>
+        <input
+          required
+          type="email"
+          id="email"
+          class="border block h-10 w-full rounded-lg outline-none px-5"
+        />
+      </div>
+      <p id="email-error" class="text-red-500 mt-1 px-8"></p>
+
+      <!-- Query type -->
+      <div class="mt-5 px-8">
+        <label class="text-gray-400">Query Type *</label>
+      </div>
+      <div class="mt-5 px-8 flex space-x-5 max-md:block">
+        <div
+          class="border rounded-lg p-2 flex items-center space-x-4 cursor-pointer w-full md:w-72"
+        >
+          <input
+            required
+            type="radio"
+            class="size-4 cursor-pointer accent-[hsl(169,82%,27%)]"
+          />
+          <p class="text-gray-400">General Enquiry</p>
+        </div>
+        <div
+          class="border rounded-lg p-2 flex items-center space-x-4 cursor-pointer w-full md:w-72 max-md:mt-5"
+        >
+          <input
+            required
+            type="radio"
+            class="size-4 cursor-pointer accent-[hsl(169,82%,27%)]"
+          />
+          <p class="text-gray-400">Support Request</p>
+        </div>
+      </div>
+      <p id="radio-error" class="text-red-500 mt-1 px-8"></p>
+
+      <!-- message input -->
+      <div class="mt-4 px-7 text-gray-500">
+        <label>Message *</label>
+        <textarea
+          required
+          id="message"
+          class="border block w-full h-40 rounded-lg outline-none px-4 mt-2"
+        ></textarea>
+        <p id="message-error" class="text-red-500 mt-1"></p>
+      </div>
+
+      <!-- checkbox -->
+      <div class="mt-8 px-8 flex items-center space-x-4">
+        <input
+          required
+          type="checkbox"
+          id="checkbox"
+          class="size-4 accent-[hsl(169,82%,27%)]"
+        />
+        <p class="text-gray-500">I consent to being contacted by the team *</p>
+      </div>
+      <p id="checkbox-error" class="text-red-500 mt-0 px-8"></p>
+
+      <!-- Button -->
+      <div class="flex justify-center mt-5">
+        <button
+          id="submit-btn"
+          class="bg-[hsl(169,82%,27%)] text-white py-3 w-full rounded-md cursor-pointer hover:bg-[hsl(187,24%,22%)] transition"
+        >
+          Submit
+        </button>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
